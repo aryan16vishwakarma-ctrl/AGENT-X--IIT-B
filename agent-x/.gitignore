@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+runtime/
+__pycache__/
+dist/
+cache/
+artifacts/
+deployments/
+test-results/
+*.tsbuildinfo
+.env

@@ -1,0 +1,47 @@
+{
+  "body": {
+    "action": "read",
+    "agent": "did:key:z6MkwZY7QtQ7mAExXsHKHnGUpmdqkvniqBS1J3CHuCqgWGqe",
+    "decision": "allowed",
+    "grant": 5,
+    "outcome": "Read access requires a current mission and a verified signature.",
+    "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "reason": "Mission verified",
+    "requestId": "cff2eb5c-31ee-4348-a8c3-2cd8f36811ce",
+    "resource": "policy",
+    "reviewOf": null,
+    "risk": {
+      "category": "normal",
+      "recentDenials": 0,
+      "recommendation": "Continue within mission scope",
+      "requests60s": 1,
+      "resourceChanges": 0,
+      "scoreBps": -2500
+    },
+    "signedRequest": {
+      "payload": {
+        "action": "read",
+        "agent": "did:key:z6MkwZY7QtQ7mAExXsHKHnGUpmdqkvniqBS1J3CHuCqgWGqe",
+        "chainId": 31337,
+        "expires": 1797006035,
+        "grant": 5,
+        "instance": "1532ac71-24a8-4b8a-a556-c3bb1dcbd422",
+        "nonce": "e1ff38da6e8054b730120832da7aeadaeaf25223cfd314edc986bc7e73eb40f6",
+        "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "resource": "policy"
+      },
+      "signature": "bfeb6a6f649e5d9aee5803c3ebfaf6a7fbe20f69ed235f52158726c7e1348b304483b56a15c687a95da770545c28e1e8dc7bc795bfefe1c7d88a0b336bdbfe05"
+    },
+    "stages": [
+      "Identity received",
+      "Challenge matched",
+      "Signature verified",
+      "Mission validated",
+      "Risk assessed",
+      "allowed"
+    ],
+    "timestamp": 1797005990
+  },
+  "hash": "318c5cba883e4ca8d4ff8f0be7912185bcd160befde651940f304b5830ee3adc",
+  "signature": "a5209b09bee1e5da0e2f7e9e2aa0d0840ef6c6a828768ec070e74c7e1e5a25e05c95c10916278b3243ec57c9b4423d92c3cf13b38d136074d5a50458f163f002"
+}
